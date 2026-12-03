@@ -1,0 +1,17 @@
+Ubuntu Mono  (UbuntuMono-Regular.ttf, Version 0.80)
+
+Copyright 2011 Canonical Ltd.  Licensed under the Ubuntu Font Licence 1.0
+
+Ubuntu and Canonical are registered trademarks of Canonical Ltd.
+
+Designer / Manufacturer: Dalton Maag Ltd
+
+The full licence text is in ubuntu-font-licence-1.0.txt (same folder).
+Official licence page: https://ubuntu.com/legal/font-licence
+
+--------------------------------------------------------------------
+Note: the notice above is reproduced verbatim from the copyright,
+trademark, designer and manufacturer fields embedded in the bundled
+UbuntuMono-Regular.ttf itself (font "name" table). It is included here
+as a stand-alone text file so that it can be easily viewed by the user,
+as clause 1 of the Ubuntu Font Licence 1.0 asks.

@@ -1,0 +1,11 @@
+.my_api_key
+_settings.json
+assets/icons/app_official.ico
+_official_assets/
+installer_output/
+test_brilliant.py
+test_coach_facts.py
+__pycache__/
+build/
+dist/
+.venv/
